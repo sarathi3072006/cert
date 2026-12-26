@@ -2,7 +2,7 @@ const app = document.getElementById('app');
 
 // Certificate files are served from the local assets/certificates folder.
 const certificateConfig = {
-  imageSrc: './assets/certificates/certificate.jpg',
+  imageSrc: './assets/certificates/certificate.jpeg',
   pdfHref: './assets/certificates/certificate.pdf',
   altText: 'Suriyanarayanan S - Data Structures and Algorithms | C certificate',
 };
