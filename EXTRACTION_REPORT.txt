@@ -1,0 +1,10 @@
+ANIMA PROJECT EXTRACTION REPORT
+===============================
+Total discovered: 17
+Extracted: 17
+Partial: 0
+Failed: 0
+
+PARTIAL FILES:
+
+FAILED FILES:
