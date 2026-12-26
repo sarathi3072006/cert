@@ -4,7 +4,9 @@ const app = document.getElementById('app');
 const certificateConfig = {
   imageSrc: './assets/certificates/certificate.jpeg',
   pdfHref: './assets/certificates/certificate.pdf',
-  altText: 'Suriyanarayanan S - Data Structures and Algorithms | C certificate',
+  altText: 'parthasarathi R - Data Structures and Algorithms | C certificate',
+  imageName: 'parthasarathi-R-Data-Structures-and-Algorithms-C-Certificate.jpeg',
+  pdfName: 'parthasarathi-R-Data-Structures-and-Algorithms-C-Certificate.pdf',
 };
 
 app.innerHTML = `
@@ -66,19 +68,19 @@ app.innerHTML = `
   </span>
   <div class="main"><div class="container"><div class="row">
     <div class="col-lg-12"><h1 class="text-center">
-      We appreciate <b>Suriyanarayanan S</b> for Studying<br>
+      We appreciate <b>parthasarathi R</b> for Studying<br>
       <b>Data Structures and Algorithms | C</b>
     </h1></div>
     <div class="col-sm-12 text-center">
-      <a href="${certificateConfig.imageSrc}" download>
+      <a href="${certificateConfig.imageSrc}" download="${certificateConfig.imageName}">
         <img class="cert" src="${certificateConfig.imageSrc}" alt="${certificateConfig.altText}">
       </a>
     </div>
     <div class="col-sm-12 text-center" style="margin-top:20px">
-      <a class="share_btn down_btn" href="${certificateConfig.imageSrc}" download><i class="fas fa-download"></i> Download image</a>
+      <a class="share_btn down_btn" href="${certificateConfig.imageSrc}" download="${certificateConfig.imageName}"><i class="fas fa-download"></i> Download image</a>
       <a class="share_btn btn-danger" href="${certificateConfig.pdfHref}" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> View PDF</a>
-      <a class="share_btn btn-danger" href="${certificateConfig.pdfHref}" download="Suriyanarayanan-S-Data-Structures-and-Algorithms-C-Certificate.pdf"><i class="fas fa-download"></i> Download PDF</a>
-      <a class="share_btn twitter_btn" target="_blank" href="http://twitter.com/share?text=Certificate%20For%20Suriyanarayanan%20S%20About%20Data%20Structures%20and%20Algorithms%20|%20C&url=https://www.mindluster.com/student/certificate/260adb54"><i class="fab fa-twitter"></i> Share</a>
+      <a id="download-certificate-pdf" class="share_btn btn-danger" href="${certificateConfig.pdfHref}" download="${certificateConfig.pdfName}"><i class="fas fa-download"></i> Download PDF</a>
+      <a class="share_btn twitter_btn" target="_blank" href="http://twitter.com/share?text=Certificate%20For%20parthasarathi%20R%20About%20Data%20Structures%20and%20Algorithms%20|%20C&url=https://www.mindluster.com/student/certificate/260adb54"><i class="fab fa-twitter"></i> Share</a>
       <a class="share_btn linkedin_btn" target="_blank" href="https://www.linkedin.com/shareArticle?mini=true&url=https://www.mindluster.com/student/certificate/260adb54"><i class="fab fa-linkedin"></i> Share</a>
       <a class="share_btn fb_share_btn" target="_blank" href="https://www.facebook.com/sharer/sharer.php?u=https://www.mindluster.com/student/certificate/260adb54"><i class="fab fa-facebook-square"></i> Share Certificate</a>
     </div>
